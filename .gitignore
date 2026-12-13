@@ -41,3 +41,4 @@ test-results/
 .env
 .env.*
 !.env.example
+src/client/mermaid-frame-asset.generated.ts
